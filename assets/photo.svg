@@ -1,0 +1,18 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder photo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffd6e8"/>
+      <stop offset="100%" stop-color="#fff1f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g transform="translate(300,230)">
+    <circle r="96" fill="#ffe9f2" stroke="#ffd1e6" stroke-width="6"/>
+    <g transform="translate(-40,-20)" fill="#ff9bb3">
+      <ellipse cx="40" cy="32" rx="36" ry="42"/>
+      <ellipse cx="-40" cy="32" rx="36" ry="42"/>
+    </g>
+    <rect x="-60" y="70" width="120" height="80" rx="14" fill="#ffd6e8" stroke="#ffc0d6"/>
+  </g>
+  <text x="300" y="540" font-family="system-ui, -apple-system,Segoe UI,Roboto,Arial" font-size="20" text-anchor="middle" fill="#b04b6d">Your photo here</text>
+</svg>

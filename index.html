@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>For You</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="A short, sweet page for someone special.">
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <div class="avatar-wrap">
+        <img src="assets/photo.svg" alt="Placeholder photo" class="avatar">
+      </div>
+      <h1>For You</h1>
+      <p class="message">A tiny corner of the web, made just for you.</p>
+      <button id="loveBtn" class="btn">Read a Line</button>
+      <p id="line" class="line" aria-live="polite"></p>
+      <div id="heart" class="heart" aria-hidden="true">❤</div>
+      <footer class="sig">— With all my heart</footer>
+    </div>
+  </main>
+
+  <script>
+    const lines = [
+      "You make ordinary days feel like sunshine.",
+      "Your smile is my favorite little miracle.",
+      "With you, home isn't a place — it's a person.",
+      "I love sharing simple moments with you, always.",
+      "Every day with you is my favorite day.",
+      "Thank you for being wonderfully you."
+    ];
+
+    const loveBtn = document.getElementById('loveBtn');
+    const lineEl = document.getElementById('line');
+    const heartEl = document.getElementById('heart');
+
+    loveBtn.addEventListener('click', () => {
+      const text = lines[Math.floor(Math.random() * lines.length)];
+      // display the line
+      lineEl.textContent = text;
+
+      // trigger heart pop animation
+      heartEl.classList.remove('pop');
+      // force reflow to restart animation
+      void heartEl.offsetWidth;
+      heartEl.classList.add('pop');
+    });
+  </script>
+</body>
+</html>
